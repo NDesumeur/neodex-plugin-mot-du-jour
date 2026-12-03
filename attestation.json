@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.motdujour",
   "repo": "NDesumeur/neodex-plugin-mot-du-jour",
-  "version": "1.4.0",
-  "sha256": "112f80ba32398c8de2c9dc71d6ccec05700a00c587cecd8b34436034d311f331",
-  "approvedAt": "2026-11-25T17:16:44.134Z",
+  "version": "1.4.1",
+  "sha256": "98a7b6925d40d85e3becdba463a66beb6c8838122100c63abb44ad2a5c30f837",
+  "approvedAt": "2026-12-03T13:21:55.234Z",
   "neobase": ">=4.0.0",
-  "signature": "JS1tlODScv+nMNrlWQpaz3YxhdgbJZY08JqgKPON4nQkpbqVRu9N0XMU6jZXp+Lv98MXmEtCpT5z0WUGkxkECA=="
+  "signature": "FFC2iIF5F1yB7mVwqqU1FO92d8N3/JuvZxwj2zUMuuuNYGa48zsDSnjtWwH21UuZsgx5zacIZgMKJhGKMYZ9Ag=="
 }
